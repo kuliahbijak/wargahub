@@ -1,0 +1,22 @@
+{
+  "name": "WargaHub — Sistem Informasi RT/RW",
+  "short_name": "WargaHub",
+  "description": "Data warga, surat pengantar, iuran & kas, pengumuman, dan pengaduan RT/RW.",
+  "start_url": "./index.html#/dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#CFE0DC",
+  "theme_color": "#28796A",
+  "lang": "id",
+  "icons": [
+    { "src": "./img/ikon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./img/ikon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./img/ikon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Ajukan Surat", "url": "./index.html#/surat?baru=1" },
+    { "name": "Bayar Iuran", "url": "./index.html#/iuran" },
+    { "name": "Lapor", "url": "./index.html#/pengaduan?baru=1" }
+  ]
+}
